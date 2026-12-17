@@ -1,0 +1,93 @@
+/* Page and game layout */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px 16px;
+    background: #101f2b;
+    color: #edf5f1;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game-shell { width: 100%; max-width: 800px; }
+header { margin-bottom: 16px; }
+.eyebrow {
+    margin: 0 0 7px;
+    color: #eac477;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+h1 { margin: 0; font-size: clamp(28px, 5vw, 40px); }
+.subtitle { margin: 6px 0 0; color: #b8cbd0; font-size: 14px; }
+/* Scoreboard and shot history */
+#hud {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+#hud div {
+    padding: 10px 14px;
+    border: 1px solid #3d5662;
+    border-radius: 8px;
+    background: #192e3b;
+    font-size: 12px;
+    color: #b8cbd0;
+}
+#hud strong { display: block; margin-top: 4px; color: #fff; font-size: 25px; }
+#score { color: #8ee0ae; }
+.round-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 12px 0;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #b8cbd0;
+}
+#history { display: flex; gap: 6px; }
+#history span {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #314450;
+    color: white;
+    font-weight: bold;
+}
+#history .goal { background: #216844; }
+#history .saved { background: #8a5b18; }
+#history .missed { background: #943c41; }
+/* Outline does not alter Canvas pointer-coordinate calculations. */
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    outline: 2px solid #57776c;
+    border-radius: 8px;
+    background: #236b48;
+    cursor: crosshair;
+}
+#status { text-align: center; margin: 14px 0 8px; font-weight: bold; }
+.legend { text-align: center; color: #b8cbd0; font-size: 12px; }
+button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 24px;
+    border: 0;
+    border-radius: 6px;
+    background: #eac477;
+    color: #101f2b;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button[hidden] { display: none; }
+button:hover { background: #ffe1a4; }
+@media (max-width: 480px) {
+    #hud div { padding: 8px; }
+    #hud strong { font-size: 20px; }
+}

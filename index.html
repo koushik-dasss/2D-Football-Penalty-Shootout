@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Football Penalty Shootout</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="game.js" defer></script>
+</head>
+<body>
+    <main class="game-shell">
+        <header>
+            <p class="eyebrow">PROJECT 13 · GDPWJ</p>
+            <h1>Penalty Shootout</h1>
+            <p class="subtitle">Five kicks. One goalkeeper. Make every shot count.</p>
+        </header>
+        <section id="hud" aria-label="Scoreboard">
+            <div>Goals<strong id="score">0</strong></div>
+            <div>Shots<strong><span id="shots">0</span>/5</strong></div>
+            <div>Saved<strong id="saved">0</strong></div>
+            <div>Missed<strong id="missed">0</strong></div>
+        </section>
+        <div class="round-info">
+            <span>SHOT RECORD</span>
+            <div id="history" aria-label="Shot record">
+                <span>–</span><span>–</span><span>–</span><span>–</span><span>–</span>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="550">
+            Your browser does not support HTML5 Canvas.
+        </canvas>
+        <p id="status" role="status">Aim with your mouse and click to shoot.</p>
+        <button id="restartBtn" hidden>Play Again</button>
+        <p class="legend">G = Goal &nbsp; · &nbsp; S = Saved &nbsp; · &nbsp; M = Missed</p>
+    </main>
+</body>
+</html>
