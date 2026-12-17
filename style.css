@@ -14,15 +14,20 @@ body {
 .game-shell { width: 100%; max-width: 800px; }
 header { margin-bottom: 16px; }
 .eyebrow {
+    text-align: center;
     margin: 0 0 7px;
     color: #eac477;
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 2px;
 }
-h1 { margin: 0; font-size: clamp(28px, 5vw, 40px); }
-.subtitle { margin: 6px 0 0; color: #b8cbd0; font-size: 14px; }
-/* Scoreboard and shot history */
+h1 { margin: 0; font-size: clamp(28px, 5vw, 40px);
+    text-align: center;
+}
+.subtitle { 
+    margin: 6px 0 0; color: #b8cbd0; font-size: 14px; 
+    text-align: center;
+}
 #hud {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
